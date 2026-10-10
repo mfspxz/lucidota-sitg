@@ -67,8 +67,7 @@ Current status: [`STATUS.md`](STATUS.md).
   into SITG: its competing-hypotheses machinery becomes the evidence-weighing
   substrate for organelles C (claims) and G (weak signals). Ornament stays
   strictly *proposal-side* — deterministic validators dispose.
-- **helnyrsh** — absorption ordered by Zack; identity pending his confirmation
-  (name not found in any records; likely voice-to-text). Tracked in STATUS.md.
+- **helnyrsh** — Zack 2026-10-10: doesn't matter. Dropped.
 
 ## Product invariant
 
