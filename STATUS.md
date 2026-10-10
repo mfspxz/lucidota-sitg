@@ -49,8 +49,7 @@ Phase 5: H-001–H-010, I-003, I-006–I-010, J-005, J-008–J-009.
 
 ## Open questions
 
-- **helnyrsh**: Zack ordered its absorption; the name appears in no records
-  (memory, ledger, workspace). Awaiting his confirmation of what it actually is.
+- **helnyrsh**: dropped per Zack 2026-10-10 ("don't matter").
 - **ornament**: absorbed as competing-hypotheses proposal engine for
   organelles C/G. Implementation of the ornament substrate itself is queued
   behind Phase 2 (needs C-008 corroboration + G-006 lineage to attach to).
