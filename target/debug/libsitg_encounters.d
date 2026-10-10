@@ -1,0 +1,1 @@
+/home/hatch/workspace/sitg/target/debug/libsitg_encounters.rlib: /home/hatch/workspace/sitg/crates/sitg-core/src/lib.rs /home/hatch/workspace/sitg/crates/sitg-core/src/store.rs /home/hatch/workspace/sitg/crates/sitg-encounters/src/lib.rs /home/hatch/workspace/sitg/crates/sitg-types/src/lib.rs
