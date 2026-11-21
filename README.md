@@ -1,3 +1,5 @@
+[Active R&D Lab] — no CI runs on record; active development, expect rough edges.
+
 # SITG — Snakes in the Grass
 
 Idempotent, receipt-backed capture of disputed claims, evidence provenance,
